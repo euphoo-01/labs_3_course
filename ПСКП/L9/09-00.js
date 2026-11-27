@@ -100,10 +100,10 @@ const server = http.createServer((req, res) => {
     return;
   }
   if (req.method === "GET" && url.pathname === "/09-08") {
-    const file = path.join(staticDir, "MyFile.txt");
+    const file = path.join(staticDir, "abarakadabra.txt");
     res.writeHead(200, {
       "Content-Type": "application/octet-stream",
-      "Content-Disposition": "attachment; filename=MyFile.txt",
+      "Content-Disposition": "attachment; filename=abarakadabra.txt",
     });
     fs.createReadStream(file).pipe(res);
     return;
