@@ -1,0 +1,19 @@
+{
+  "name": "pskp-lab11",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "client:upload": "node 11-01a.js",
+    "client:download": "node 11-02a.js",
+    "client:broadcast": "node 11-03a.js",
+    "client:json": "node 11-04a.js",
+    "client:rpc": "node 11-05a.js",
+    "client:events": "node 11-06a.js",
+    "client:notify": "node 11-07a.js"
+  },
+  "dependencies": {
+    "rpc-websockets": "^9.0.4",
+    "ws": "^8.18.0"
+  }
+}
